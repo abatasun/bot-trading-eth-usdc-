@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "policy_state": {
+    "last_sell_ts": null,
+    "last_buy_ts": 1782316800,
+    "last_shallow_buy_ts": null,
+    "sell_tranches_used": 0,
+    "buy_tranches_used": 1,
+    "shallow_tranches_used": 0,
+    "last_rsi": 40.94896311554826,
+    "equity_peak_usd": 6016.702570351122,
+    "emergency_stopped": false,
+    "emergency_reason": "",
+    "trade_count_by_day": {
+      "2026-06-23": 1,
+      "2026-06-24": 1
+    },
+    "daily_pnl_usdc": 0.0,
+    "last_pnl_reset_date": ""
+  },
+  "paper_portfolio": {
+    "eth": 1.3278673140007675,
+    "usdc": 3839.46,
+    "start_eth": 0.0,
+    "start_usdc": 6000.0
+  },
+  "mode": "paper",
+  "updated_at": "2026-06-24T22:08:39+00:00"
+}
