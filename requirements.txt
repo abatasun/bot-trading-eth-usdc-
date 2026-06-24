@@ -1,0 +1,22 @@
+# ETH/USDC Base trading bot — production stack
+web3>=6.15.0
+aiohttp>=3.9.0
+python-dotenv>=1.0.0
+eth-account>=0.11.0
+pydantic>=2.6.0
+pydantic-settings>=2.2.0
+rich>=13.7.0
+websockets>=12.0
+numpy>=1.26.0
+matplotlib>=3.7.0
+
+# Trading Dashboard backend
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+httpx>=0.27.0
+
+# Base MCP Agent Integration
+coinbase-agentkit>=0.1.0
+fastmcp>=2.0.0
+
+filelock>=3.0

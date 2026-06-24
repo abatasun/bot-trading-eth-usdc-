@@ -1,0 +1,5 @@
+# Development-only dependencies for the eth-usdc-base-bot test suite.
+# The runtime dependencies in requirements.txt are intentionally NOT modified;
+# the Base Token Momentum Scanner design forbids adding new runtime deps.
+hypothesis>=6.100.0
+pytest>=8.0.0
