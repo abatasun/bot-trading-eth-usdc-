@@ -7,7 +7,7 @@
     "sell_tranches_used": 0,
     "buy_tranches_used": 1,
     "shallow_tranches_used": 0,
-    "last_rsi": 40.94896311554826,
+    "last_rsi": 42.14391210908164,
     "equity_peak_usd": 6016.702570351122,
     "emergency_stopped": false,
     "emergency_reason": "",
@@ -25,5 +25,5 @@
     "start_usdc": 6000.0
   },
   "mode": "paper",
-  "updated_at": "2026-06-24T22:08:39+00:00"
+  "updated_at": "2026-06-24T23:20:23+00:00"
 }
